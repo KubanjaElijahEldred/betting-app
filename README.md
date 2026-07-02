@@ -11,7 +11,7 @@ A modern sports betting and fantasy football dashboard built with React, Java Sp
 - 🏆 **Multiple Pages** - Players, Matches, Leagues, Statistics.Betting, Profile
 - 📱 **Responsive Design** - Modern UI with TailwindCSS
 
-## Tech Stack
+## Tech Stack,
 
 ### Frontend
 - React 18 with TypeScript
@@ -21,7 +21,7 @@ A modern sports betting and fantasy football dashboard built with React, Java Sp
 - Responsive design
 
 ### Backend
-- Java 17
+- Java 17,
 - Spring Boot 3.1.5
 - Spring Security with JWT
 - MongoDB integration
