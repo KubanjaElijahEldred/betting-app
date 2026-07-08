@@ -1,4 +1,4 @@
-# Sports Betting Dashboards
+# Sports Betting Dashboard
 
 A modern sports betting and fantasy football dashboard built with React, Java Spring Boot, and MongoDB
 
